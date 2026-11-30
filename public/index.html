@@ -505,7 +505,11 @@
       padding: 1rem 1.5rem;
       align-items: center;
     }
+    /* Pills grow to fill the row, so every row ends at the same edge
+       whatever the number of pills; wider labels keep wider pills. */
     .stack-pill {
+      flex: 1 1 auto;
+      text-align: center;
       font-family: var(--mono);
       font-size: 0.75rem;
       padding: 0.35rem 0.9rem;
