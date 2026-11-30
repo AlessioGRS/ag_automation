@@ -1,3 +1,9 @@
 node_modules/
 .wrangler/
 .dev.vars
+
+# Old profile photos, replaced by public/ritratto.jpg: kept locally, not published.
+public/profile.jpg
+public/profile2.jpg
+public/profile_full.jpg
+public/profile_original.jpg
