@@ -446,12 +446,6 @@
       cursor: default;
     }
     .service-card:hover { background: var(--bg3); }
-    .service-num {
-      font-family: var(--mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.15em;
-      color: var(--accent);
-    }
     .service-name {
       font-size: 1.3rem;
       font-weight: 600;
@@ -1178,7 +1172,6 @@
               <div className="services-grid">
                 {services.items.map((svc, i) => (
                   <div key={i} className="service-card fade-up">
-                    <div className="service-num">0{i+1}</div>
                     <div className="service-name">{svc.name}</div>
                     <div className="service-desc">{svc.desc}</div>
                     <div className="service-tags">
