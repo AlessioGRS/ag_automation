@@ -11,13 +11,13 @@
     "run_worker_first": ["/api/*"]
   },
   "vars": {
-    "MAIL_TO": "alessio.grasselli@outlook.com",
+    "MAIL_TO": "alessio@agautomation.it",
     "MAIL_FROM": "AG Automation <noreply@agautomation.it>"
   },
   // Branch previews (Workers Builds) need their own vars. Same recipient: preview test mails go to Alessio too.
   "previews": {
     "vars": {
-      "MAIL_TO": "alessio.grasselli@outlook.com",
+      "MAIL_TO": "alessio@agautomation.it",
       "MAIL_FROM": "AG Automation <noreply@agautomation.it>"
     }
   },
