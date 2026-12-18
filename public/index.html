@@ -363,7 +363,8 @@
     .about-body p + p { margin-top: 1.25rem; }
     .about-stats {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
       gap: 1px;
       background: var(--border);
       border: 1px solid var(--border);
@@ -753,7 +754,7 @@
           p2: "I've designed and delivered systems for some of the most demanding names in automotive manufacturing, where reliability isn't optional and downtime is never acceptable.",
           p3: 'I work independently, communicate clearly, and deliver on time.',
           clientsLabel: 'Past clients include',
-          stats: ['Years experience','Major OEM clients','Core disciplines','Missed deadlines'],
+          stats: ['Years experience','Major OEM clients','Machines and projects completed','Countries with installations'],
         },
         services: {
           label: '02 — Services',
@@ -820,7 +821,7 @@
           p2: "Ho progettato e consegnato sistemi per alcuni dei nomi più esigenti nel settore automobilistico, dove l'affidabilità non è opzionale e i fermi macchina non sono mai accettabili.",
           p3: 'Lavoro in modo indipendente, comunico con chiarezza e rispetto le scadenze.',
           clientsLabel: 'Clienti passati',
-          stats: ['Anni di esperienza','Clienti OEM principali','Discipline principali','Scadenze mancate'],
+          stats: ['Anni di esperienza','Clienti OEM principali','Macchine e progetti completati','Paesi con installazioni'],
         },
         services: {
           label: '02 — Servizi',
@@ -865,7 +866,7 @@
         footerCopy: '© 2026 AG Automation. Tutti i diritti riservati.',
         terminal: [
           { type:'cmd', text:'whoami' },
-          { type:'out', text:'Alessio Grasselli — Ingegnere Software & Specialista Automazione' },
+          { type:'out', text:'Alessio Grasselli — Ingegnere Software & Automazione' },
           { type:'cmd', text:'cat competenze.txt' },
           { type:'out', text:'.NET  |  Automazione PLC  |  API Dev  |  CI/CD' },
           { type:'cmd', text:'echo $STATO' },
@@ -1160,7 +1161,7 @@
                   )}
                 </div>
                 <div className="about-stats fade-up">
-                  {[['7+',about.stats[0]],['10+',about.stats[1]],['3',about.stats[2]],['0',about.stats[3]]].map(([num,label]) => (
+                  {[['7+',about.stats[0]],['10+',about.stats[1]],['20+',about.stats[2]],['10',about.stats[3]]].map(([num,label]) => (
                     <div key={label} className="stat-cell">
                       <span className="stat-num">{num}</span>
                       <span className="stat-label">{label}</span>
