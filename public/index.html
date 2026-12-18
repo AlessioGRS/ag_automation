@@ -763,7 +763,7 @@
             { name: '.NET Development', desc: 'Robust, scalable backend applications built with modern .NET — from microservices and REST APIs to complex domain-driven business logic. Clean architecture, thoroughly tested.' },
             { name: 'API Development', desc: 'Design and implementation of production-grade APIs — RESTful or GraphQL, with authentication, rate limiting, documentation and versioning baked in from the start.' },
             { name: 'PLC Automation', desc: 'Industrial control systems for production lines and machinery — from specification to commissioning. Specialised in Beckhoff TwinCAT for high-performance real-time control in demanding environments.' },
-            { name: 'CI/CD Pipelines', desc: 'Automated build, test and deployment pipelines that eliminate manual steps and reduce the risk of human error — so your team can ship confidently and frequently.' },
+            { name: 'AI Automation', desc: 'AI automations integrated into business and production processes.' },
           ],
         },
         stack: {
@@ -829,8 +829,8 @@
           items: [
             { name: 'Sviluppo .NET', desc: 'Applicazioni backend robuste e scalabili costruite con .NET moderno — da microservizi e API REST a logica di business complessa. Architettura pulita, testata a fondo.' },
             { name: 'Sviluppo API', desc: 'Progettazione e implementazione di API di livello produzione — RESTful o GraphQL, con autenticazione, rate limiting, documentazione e versionamento integrati fin dall\'inizio.' },
-            { name: 'Automazione PLC', desc: 'Sistemi di controllo industriale per linee di produzione e macchinari — dalla specifica alla messa in servizio. Specializzato in Beckhoff TwinCAT per il controllo in tempo reale ad alte prestazioni.' },
-            { name: 'Pipeline CI/CD', desc: 'Pipeline automatizzate di build, test e deploy che eliminano i passaggi manuali e riducono il rischio di errori umani — così il tuo team può rilasciare con sicurezza e frequenza.' },
+            { name: 'Automazione PLC', desc: 'Sistemi di controllo industriale per linee di produzione e macchinari — dalla specifica alla messa in servizio. Specializzato in Beckhoff TwinCAT e Siemens' },
+            { name: 'Automazioni con IA', desc: 'Automazioni con Intelligenza artificiale integrate nei processi aziendali e produttivi' },
           ],
         },
         stack: {
@@ -1060,9 +1060,8 @@
       const stackData = [
         { cat: stack.cats[0], pills: ['C#','SQL','ST (IEC 61131)','PowerShell','YAML'], primary:[0,1] },
         { cat: stack.cats[1], pills: ['.NET / ASP.NET','Entity Framework','xUnit / NUnit'], primary:[0] },
-        { cat: stack.cats[2], pills: ['Beckhoff TwinCAT','EtherCAT','ADS Protocol'], primary:[0] },
+        { cat: stack.cats[2], pills: ['Beckhoff TwinCAT','EtherCAT','Siemens'], primary:[0] },
         { cat: stack.cats[3], pills: ['SQL Server','PostgreSQL','SQLite'], primary:[0] },
-        { cat: stack.cats[4], pills: ['GitHub Actions','Azure DevOps','Docker','Git'], primary:[0] },
       ];
 
       // Language-independent project data, keyed by the id used in the translated items.
@@ -1186,7 +1185,7 @@
                         ['C# / .NET 8','ASP.NET Core','EF Core'],
                         ['REST','SQL','Swagger / OpenAPI'],
                         ['Beckhoff TwinCAT','IEC 61131-3','EtherCAT'],
-                        ['GitHub Actions','Docker','Azure DevOps'],
+                        ['LLM','AI Agents','Workflow Automation'],
                       ][i].map(tag => <span key={tag} className="tag">{tag}</span>)}
                     </div>
                   </div>
